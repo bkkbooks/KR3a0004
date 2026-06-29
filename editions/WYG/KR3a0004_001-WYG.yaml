@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3a0004/WYG/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 新語
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 03:49:08.149155'
+  source:
+    repository: kanripo
+    path: KR3a0004/KR3a0004_001.txt
+hash: sha256:7aa3c180c9b539037e5ffa01f0be33b8c5b5e1388ca234958f28eba0f11c8403

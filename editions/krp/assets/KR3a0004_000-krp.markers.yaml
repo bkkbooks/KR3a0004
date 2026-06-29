@@ -1,0 +1,296 @@
+canonical_identifier: bkk:krp/KR3a0004/krp/v1/markers/0
+seq: 0
+markers:
+  front: []
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR3a0004_SBCK_000-1a01}
+  - {type: variant, offset: 0, length: 2, content: 新刋, WYG: 欽定四庫全書子部一}
+  - {type: page-break, offset: 0, content: '', id: KR3a0004_WYG_000-1a, image: WYG0695/WYG0695-0369a.png}
+  - {type: variant, offset: 4, length: 34, content: 序漢班固論列劉向父子所校書為藝文志又即歆所奏七畧中序六藝為九種首之以, WYG: ''}
+  - {type: 'kr:newline', offset: 5, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl2}
+  - {type: line-break, offset: 5, content: '', id: KR3a0004_SBCK_000-1a02}
+  - {type: variant, offset: 14, length: 1, content: 所, SBCK: 􅀁}
+  - {type: 'kr:newline', offset: 22, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl3}
+  - {type: line-break, offset: 22, content: '', id: KR3a0004_SBCK_000-1a03}
+  - {type: variant, offset: 24, length: 1, content: 所, SBCK: 􅀁}
+  - {type: 'kr:newline', offset: 39, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl4}
+  - {type: line-break, offset: 39, content: '', id: KR3a0004_SBCK_000-1a04}
+  - {type: variant, offset: 40, length: 37, content: 者流稱其出於司徒之官游文於六經之中留意扵仁義之際宗師仲尼以重其言雖未必盡然, WYG: 類提}
+  - {type: variant, offset: 54, length: 1, content: 經, SBCK: 􅀴}
+  - {type: 'kr:newline', offset: 56, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl5}
+  - {type: line-break, offset: 56, content: '', id: KR3a0004_SBCK_000-1a05}
+  - {type: 'kr:newline', offset: 73, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl6}
+  - {type: line-break, offset: 73, content: '', id: KR3a0004_SBCK_000-1a06}
+  - {type: variant, offset: 78, length: 13, content: 亦有近似者矣書凢五十三家而, WYG: 臣等謹案新語二卷舊本題漢}
+  - {type: 'kr:newline', offset: 90, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl7}
+  - {type: line-break, offset: 90, content: '', id: KR3a0004_SBCK_000-1a07}
+  - {type: variant, offset: 93, length: 0, content: '', WYG: 撰案漢書賈本傳稱著}
+  - {type: variant, offset: 98, length: 6, content: 實存焉予讀其, WYG: 漢}
+  - {type: variant, offset: 105, length: 2, content: 信固, WYG: 藝文志儒家陸賈二十七篇蓋兼他所論述計}
+  - {type: 'kr:newline', offset: 107, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl8}
+  - {type: line-break, offset: 107, content: '', id: KR3a0004_SBCK_000-1a08}
+  - {type: variant, offset: 108, length: 4, content: 知言又嘆, WYG: 隋志則作新語二卷此本卷數與隋志合篇數與本傳合似為舊本然漢書}
+  - {type: variant, offset: 115, length: 0, content: '', WYG: 傳稱遷取戰國策楚漢春秋陸賈新語作史記楚漢春秋張守節正義猶引}
+  - {type: page-break, offset: 115, content: '', id: KR3a0004_WYG_000-1b, image: WYG0695/WYG0695-0369b.png}
+  - {type: variant, offset: 116, length: 1, content: 雄, WYG: 今佚不可考戰國策取九十三事皆與今本合惟是書之文悉不見}
+  - {type: variant, offset: 118, length: 33, content: 文也遷傳賈拜大中大夫時時前說稱詩書髙帝罵之曰乃公居馬上得之安事詩書, WYG: 史記王充論衡本性篇引陸}
+  - {type: 'kr:newline', offset: 124, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl9}
+  - {type: line-break, offset: 124, content: '', id: KR3a0004_SBCK_000-1a09}
+  - {type: variant, offset: 131, length: 1, content: 說, SBCK: 􅀃}
+  - {type: 'kr:newline', offset: 141, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl10}
+  - {type: line-break, offset: 141, content: '', id: KR3a0004_SBCK_000-1a10}
+  - {type: variant, offset: 153, length: 0, content: '', WYG: 天地生人也以禮義之性人能察已所以受命則順順謂之道今本亦無其文又榖梁傳至漢武帝時始出而道基篇末乃引榖梁傳曰時代尤相牴牾其殆後人依托非賈原本歟考}
+  - {type: page-break, offset: 153, content: '', id: KR3a0004_WYG_000-2a, image: WYG0695/WYG0695-0370a.png}
+  - {type: variant, offset: 154, length: 0, content: '', WYG: 總意林所載皆與今本相符李善文選註於司馬彪贈山濤詩引新語曰楩柟仆則為世用於王粲從軍詩引新語曰聖人承天威承天功與之爭功豈不難哉於陸機日出東南隅行引新語曰髙臺百仞於古詩第一首引新語曰邪臣之蔽賢猶浮雲之蔽日月於張載雜詩第七首引新語曰建大功於天下者必垂名於萬世也以今本核校雖文句有詳畧異同而大致亦悉相應似其偽猶在唐前惟王海稱陸賈新語今存於世者道基術事輔政無為資賢至徳懷慮纔七篇此本十有二篇乃反多於宋本為不可解或後人因不完之本補綴五篇以合本傳舊目也今但據其書論之則大㫖皆崇王道黜霸術歸本於修身用人其稱引老子者惟思務篇引}
+  - {type: page-break, offset: 154, content: '', id: KR3a0004_WYG_000-2b, image: WYG0695/WYG0695-0370b.png}
+  - {type: variant, offset: 155, length: 4, content: 得之寧可, WYG: 徳不徳一語餘皆}
+  - {type: 'kr:newline', offset: 158, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl11}
+  - {type: page-break, offset: 158, content: '', id: KR3a0004_SBCK_000-1b}
+  - {type: 'kr:newline', offset: 158, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl12}
+  - {type: line-break, offset: 158, content: '', id: KR3a0004_SBCK_000-1b01}
+  - {type: variant, offset: 160, length: 1, content: 馬, WYG: 聖}
+  - {type: page-break, offset: 160, content: '', id: KR3a0004_WYG_000-3a, image: WYG0695/WYG0695-0370c.png}
+  - {type: variant, offset: 161, length: 1, content: 上, WYG: 賢}
+  - {type: variant, offset: 162, length: 1, content: 治, WYG: 為}
+  - {type: variant, offset: 163, length: 1, content: 乎, WYG: 宗}
+  - {type: variant, offset: 164, length: 1, content: 湯, WYG: 所}
+  - {type: variant, offset: 165, length: 1, content: 武, WYG: 援}
+  - {type: variant, offset: 166, length: 1, content: 逆, WYG: 據}
+  - {type: variant, offset: 167, length: 1, content: 取, WYG: 多}
+  - {type: variant, offset: 168, length: 1, content: 而, WYG: 春}
+  - {type: variant, offset: 169, length: 1, content: 以, WYG: 秋}
+  - {type: variant, offset: 170, length: 1, content: 順, WYG: 論}
+  - {type: variant, offset: 171, length: 1, content: 守, WYG: 語}
+  - {type: variant, offset: 174, length: 4, content: 武並用長, WYG: 漢儒自董仲舒外未有如是之醇正者流傳既}
+  - {type: 'kr:newline', offset: 175, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl13}
+  - {type: line-break, offset: 175, content: '', id: KR3a0004_SBCK_000-1b02}
+  - {type: variant, offset: 179, length: 0, content: '', WYG: 其真其贋存而不論可矣所載衛公子鱄奔晉一條與三傳皆不合莫詳所本中多闕文亦無可校補所稱文公種米曽子駕羊諸事劉晝新論馬總意林皆全句引}
+  - {type: variant, offset: 180, length: 18, content: 術也昔者吴王夫差智伯極武而亡秦任刑法, WYG: 知無訛誤然皆}
+  - {type: 'kr:newline', offset: 192, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl14}
+  - {type: line-break, offset: 192, content: '', id: KR3a0004_SBCK_000-1b03}
+  - {type: variant, offset: 199, length: 24, content: 變卒滅趙氏郷使秦以并天下行仁義法先聖陛下安得而有, WYG: 知其何説又據犁嗝報}
+  - {type: 'kr:newline', offset: 209, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl15}
+  - {type: line-break, offset: 209, content: '', id: KR3a0004_SBCK_000-1b04}
+  - {type: variant, offset: 224, length: 111, content: 帝有慙色謂賈曰試為我著秦所以失天下吾所以得之者及古成敗之國賈凢著十二篇今其書不下數千言而其要旨不越遷數言扵是乎知遷之雄於文序事覈而眀可指也然遷尚豪狹喜縦横而稱其固辨士固稍知重儒術既列其書扵儒又賛其身名俱榮為優扵􅐱婁建通軰賈, WYG: 語訓詁}
+  - {type: 'kr:newline', offset: 226, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl16}
+  - {type: line-break, offset: 226, content: '', id: KR3a0004_SBCK_000-1b05}
+  - {type: variant, offset: 236, length: 1, content: 所, SBCK: 􅀁}
+  - {type: variant, offset: 242, length: 1, content: 所, SBCK: 􅀁}
+  - {type: 'kr:newline', offset: 243, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl17}
+  - {type: line-break, offset: 243, content: '', id: KR3a0004_SBCK_000-1b06}
+  - {type: 'kr:newline', offset: 260, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl18}
+  - {type: line-break, offset: 260, content: '', id: KR3a0004_SBCK_000-1b07}
+  - {type: 'kr:newline', offset: 277, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl19}
+  - {type: line-break, offset: 277, content: '', id: KR3a0004_SBCK_000-1b08}
+  - {type: 'kr:newline', offset: 294, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl20}
+  - {type: line-break, offset: 294, content: '', id: KR3a0004_SBCK_000-1b09}
+  - {type: 'kr:newline', offset: 311, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl21}
+  - {type: line-break, offset: 311, content: '', id: KR3a0004_SBCK_000-1b10}
+  - {type: 'kr:newline', offset: 328, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl22}
+  - {type: page-break, offset: 328, content: '', id: KR3a0004_SBCK_000-2a}
+  - {type: 'kr:newline', offset: 328, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl23}
+  - {type: line-break, offset: 328, content: '', id: KR3a0004_SBCK_000-2a01}
+  - {type: variant, offset: 336, length: 9, content: 有以自致之㢤故知人, WYG: ''}
+  - {type: 'kr:newline', offset: 345, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl24}
+  - {type: line-break, offset: 345, content: '', id: KR3a0004_SBCK_000-2a02}
+  - {type: variant, offset: 347, length: 3, content: 以無所, WYG: 通古書佚亡今不盡}
+  - {type: variant, offset: 349, length: 1, content: 所, SBCK: 􅀁}
+  - {type: variant, offset: 351, length: 105, content: 有所見必不能掩矣先儒議其逆取順守之說及秦雖行仁義不可及者秦漢辨士豈足及此要之亦為髙帝既定天下而言之耳其書亦不復見此論豈遷以已見文餙其說而致然歟若其两使南粤調和平勃以平諸吕自為大有功於漢其識見議論非惟椎埋屠狗之軰, WYG: 闕}
+  - {type: variant, offset: 352, length: 1, content: 所, SBCK: 􅀁}
+  - {type: variant, offset: 356, length: 1, content: 能, SBCK: 􅀎}
+  - {type: 'kr:newline', offset: 362, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl25}
+  - {type: line-break, offset: 362, content: '', id: KR3a0004_SBCK_000-2a03}
+  - {type: variant, offset: 364, length: 1, content: 取, SBCK: 􅂑}
+  - {type: variant, offset: 368, length: 1, content: 說, SBCK: 􅀃}
+  - {type: 'kr:newline', offset: 379, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl26}
+  - {type: line-break, offset: 379, content: '', id: KR3a0004_SBCK_000-2a04}
+  - {type: 'kr:newline', offset: 396, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl27}
+  - {type: line-break, offset: 396, content: '', id: KR3a0004_SBCK_000-2a05}
+  - {type: 'kr:newline', offset: 413, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl28}
+  - {type: line-break, offset: 413, content: '', id: KR3a0004_SBCK_000-2a06}
+  - {type: variant, offset: 417, length: 1, content: 說, SBCK: 􅀃}
+  - {type: 'kr:newline', offset: 430, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl29}
+  - {type: line-break, offset: 430, content: '', id: KR3a0004_SBCK_000-2a07}
+  - {type: 'kr:newline', offset: 447, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl30}
+  - {type: line-break, offset: 447, content: '', id: KR3a0004_SBCK_000-2a08}
+  - {type: variant, offset: 456, length: 1, content: 所, SBCK: 􅀁}
+  - {type: variant, offset: 458, length: 16, content: 及而一時射利賈友採芝綿蕞之徒亦豈, WYG: 知}
+  - {type: 'kr:newline', offset: 464, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl31}
+  - {type: line-break, offset: 464, content: '', id: KR3a0004_SBCK_000-2a09}
+  - {type: variant, offset: 475, length: 3, content: 企㢤其, WYG: 也乾隆四十六年十月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀欽定四庫全}
+  - {type: page-break, offset: 475, content: '', id: KR3a0004_WYG_000-3b, image: WYG0695/WYG0695-0370d.png}
+  - {type: page-break, offset: 475, content: '', id: KR3a0004_WYG_001-1a, image: WYG0695/WYG0695-0371a.png}
+  - {type: variant, offset: 479, length: 1, content: 所, SBCK: 􅀁}
+  - {type: variant, offset: 479, length: 344, content: 所論亦正且多崇儉尚静䓁語似亦有啓文景蕭曺之治者但無叚落條理如先儒所論賈誼之失自是當時急於論事動人主聴不暇精擇渾融觀遷謂其毎奏一篇帝輒稱善其稱新語又出於他人可見其随時論奏非若後世之著述次苐成一家言也其所分篇目則固所稱向輒條其篇目撮其㫖意奏之者必非其所自定然其言既與遷傳合而篇次至于今不訛且雄偉粗壮漢中葉以来所不及其為真本無疑秦漢之書傳至于今無訛妄如此者良亦鮮㢤方今承平既乆文章熾興有識者或病其過於細而弱也故徃徃搜秦漢之佚書而梓之然辨鍳未精以偽為真則害道壊教亦有之矣予竊病焉適過桐郷訪宗合族而得其令莆陽李君梓是書見眎予素聞李君學博意誠履樸守謙而敏扵政事今觀是益可見其見之明而擇之精也樂書諸其首君名廷梧字仲陽以已未進士来已二年此又仕優而學之一端云皇明弘治壬戌嵗日長至翰林國史脩撰儒林郎華亭錢福序, WYG: ''}
+  - {type: 'kr:newline', offset: 481, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl32}
+  - {type: line-break, offset: 481, content: '', id: KR3a0004_SBCK_000-2a10}
+  - {type: 'kr:newline', offset: 498, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl33}
+  - {type: page-break, offset: 498, content: '', id: KR3a0004_SBCK_000-2b}
+  - {type: 'kr:newline', offset: 498, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl34}
+  - {type: line-break, offset: 498, content: '', id: KR3a0004_SBCK_000-2b01}
+  - {type: variant, offset: 511, length: 1, content: 所, SBCK: 􅀁}
+  - {type: 'kr:newline', offset: 515, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl35}
+  - {type: line-break, offset: 515, content: '', id: KR3a0004_SBCK_000-2b02}
+  - {type: 'kr:newline', offset: 532, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl36}
+  - {type: line-break, offset: 532, content: '', id: KR3a0004_SBCK_000-2b03}
+  - {type: variant, offset: 544, length: 1, content: 輒, SBCK: 􅂺}
+  - {type: 'kr:newline', offset: 549, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl37}
+  - {type: line-break, offset: 549, content: '', id: KR3a0004_SBCK_000-2b04}
+  - {type: 'kr:newline', offset: 566, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl38}
+  - {type: line-break, offset: 566, content: '', id: KR3a0004_SBCK_000-2b05}
+  - {type: variant, offset: 578, length: 1, content: 所, SBCK: 􅀁}
+  - {type: 'kr:newline', offset: 583, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl39}
+  - {type: line-break, offset: 583, content: '', id: KR3a0004_SBCK_000-2b06}
+  - {type: variant, offset: 584, length: 1, content: 所, SBCK: 􅀁}
+  - {type: variant, offset: 587, length: 1, content: 輒, SBCK: 􅂺}
+  - {type: 'kr:newline', offset: 600, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl40}
+  - {type: line-break, offset: 600, content: '', id: KR3a0004_SBCK_000-2b07}
+  - {type: variant, offset: 602, length: 1, content: 所, SBCK: 􅀁}
+  - {type: 'kr:newline', offset: 617, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl41}
+  - {type: line-break, offset: 617, content: '', id: KR3a0004_SBCK_000-2b08}
+  - {type: variant, offset: 631, length: 1, content: 所, SBCK: 􅀁}
+  - {type: 'kr:newline', offset: 634, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl42}
+  - {type: line-break, offset: 634, content: '', id: KR3a0004_SBCK_000-2b09}
+  - {type: 'kr:newline', offset: 651, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl43}
+  - {type: line-break, offset: 651, content: '', id: KR3a0004_SBCK_000-2b10}
+  - {type: 'kr:newline', offset: 668, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl44}
+  - {type: page-break, offset: 668, content: '', id: KR3a0004_SBCK_000-3a}
+  - {type: 'kr:newline', offset: 668, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl45}
+  - {type: line-break, offset: 668, content: '', id: KR3a0004_SBCK_000-3a01}
+  - {type: 'kr:newline', offset: 685, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl46}
+  - {type: line-break, offset: 685, content: '', id: KR3a0004_SBCK_000-3a02}
+  - {type: 'kr:newline', offset: 702, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl47}
+  - {type: line-break, offset: 702, content: '', id: KR3a0004_SBCK_000-3a03}
+  - {type: 'kr:newline', offset: 719, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl48}
+  - {type: line-break, offset: 719, content: '', id: KR3a0004_SBCK_000-3a04}
+  - {type: 'kr:newline', offset: 736, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl49}
+  - {type: line-break, offset: 736, content: '', id: KR3a0004_SBCK_000-3a05}
+  - {type: variant, offset: 744, length: 1, content: 履, SBCK: 􅂂}
+  - {type: 'kr:newline', offset: 753, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl50}
+  - {type: line-break, offset: 753, content: '', id: KR3a0004_SBCK_000-3a06}
+  - {type: 'kr:newline', offset: 770, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl51}
+  - {type: line-break, offset: 770, content: '', id: KR3a0004_SBCK_000-3a07}
+  - {type: 'kr:newline', offset: 787, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl52}
+  - {type: line-break, offset: 787, content: '', id: KR3a0004_SBCK_000-3a08}
+  - {type: 'kr:newline', offset: 799, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl53}
+  - {type: line-break, offset: 799, content: '', id: KR3a0004_SBCK_000-3a09}
+  - {type: 'kr:newline', offset: 811, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl54}
+  - {type: line-break, offset: 811, content: '', id: KR3a0004_SBCK_000-3a10}
+  - {type: 'kr:newline', offset: 823, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl55}
+  - {type: page-break, offset: 823, content: '', id: KR3a0004_SBCK_000-3b}
+  - {type: 'kr:newline', offset: 823, content: '
+
+      ', id: KR3a0004_krp_000-bkkkrnewl56}
+  back: []
+hash: sha256:2c9f64785f71169b84e2a76208b34279eca3484935c10d7fe346fa25bb419f94
